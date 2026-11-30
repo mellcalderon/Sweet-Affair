@@ -151,6 +151,9 @@ videoCards.forEach((card) => {
  */
 let lastFocusedElement = null; // elemento con foco antes de abrir un modal
 let currentSlide = 0; 
+/**
+ * Abre el modal de un producto y bloquea el scroll del fondo.
+ */
 function openModal(id) {
   lastFocusedElement = document.activeElement;
   const modal = document.getElementById(id);
@@ -170,6 +173,3 @@ function closeModal(id) {
   document.body.style.overflow = "";
   if (lastFocusedElement) lastFocusedElement.focus();
 }
-
-
-
